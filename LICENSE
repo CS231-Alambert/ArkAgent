@@ -1,0 +1,58 @@
+MIT License
+
+Copyright (c) 2026 Lambert Liu (lambert24559)
+
+This project is developed by a university student as part of coursework and
+personal research in HarmonyOS application development, MCP (Model Context
+Protocol) server implementation, and Claude Code Skill engineering.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope
+
+This license applies to the original code in this repository, including:
+  - arkagent/ (MCP Server — server, indexer, tools, rules)
+  - scripts/ (Shell tools — scaffold, self-check, cron-update, fetch utilities)
+  - docs/scripts/ (crawl-update.py, clean-markdown.py, convert-all.sh)
+  - tests/ (pytest test suite)
+  - SKILL.md, REFERENCE.md, PITFALLS.md, EXAMPLES.md, README.md
+
+Third-Party Content
+
+The documentation in the following directories is sourced from the
+Huawei HarmonyOS Developer Documentation
+(https://developer.huawei.com/consumer/cn/doc/) and is © Huawei Technologies Co., Ltd.
+These files are included for reference purposes only and are not covered by the
+MIT license above:
+
+  - docs/arkweb/
+  - docs/arkts/
+  - docs/arkui/
+  - docs/ui-design-kit/
+  - docs/arkdata/
+  - docs/background-task-kit/
+  - docs/content-embed-kit/
+  - docs/core-file-kit/
+  - docs/data-augmentation-kit/
+  - docs/form-kit/
+  - docs/ipc-kit/
+
+See: https://developer.huawei.com/consumer/cn/doc/
